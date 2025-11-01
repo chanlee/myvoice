@@ -1,0 +1,19 @@
+# 텍스트 음성 변환 프로그램 (Text-to-Speech) 의존성
+# Python 3.8+ 필요
+# 생성일: 2025년 11월 1일
+# pip freeze를 통해 검증된 정확한 버전
+
+# 핵심 패키지 - Google Text-to-Speech
+gTTS==2.5.4
+
+# 의존성 패키지들 (gTTS가 필요로 하는 패키지들)
+certifi==2025.10.5
+charset-normalizer==3.4.4
+click==8.1.8
+idna==3.11
+requests==2.32.5
+urllib3==2.5.0
+
+# 참고사항:
+# - argparse는 Python 3.2+에서 표준 라이브러리이므로 별도 설치 불필요
+# - 이 파일은 pip freeze 결과를 기반으로 작성되어 호환성이 보장됨

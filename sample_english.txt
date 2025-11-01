@@ -1,0 +1,6 @@
+Hello, this is a text-to-speech test using gTTS.
+
+We are testing whether the program works correctly for English text conversion.
+The text-to-speech technology converts written text into natural-sounding speech.
+
+Thank you for testing this program.
